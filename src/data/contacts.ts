@@ -1,5 +1,5 @@
 export interface ContactLink {
-  id: 'github' | 'telegram' | 'email' | 'phone'
+  id: 'github' | 'linkedin' | 'telegram' | 'email' | 'phone'
   label: string
   value: string
   /** Text placed on the clipboard */
@@ -41,6 +41,14 @@ export const contacts: ContactLink[] = [
     href: 'https://github.com/flory406',
     external: true,
   },
+  {
+    id: 'linkedin',
+    label: 'LinkedIn',
+    value: 'Andrew Meryo',
+    copy: 'https://www.linkedin.com/in/%D0%B0%D0%BD%D0%B4%D1%80%D1%96%D0%B9-%D0%BC%D0%B5%D1%80%D0%B9%D0%BE-914130456/',
+    href: 'https://www.linkedin.com/in/%D0%B0%D0%BD%D0%B4%D1%80%D1%96%D0%B9-%D0%BC%D0%B5%D1%80%D0%B9%D0%BE-914130456/',
+    external: true,
+  },
 ]
 
-export const CV_URL = '/cv/Andrii-Meryo-Frontend-CV.pdf'
+export const CV_URL = '/cv/Andrew-Meryo-Frontend-CV.pdf'

@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowUpRight, Check, Copy, Mail, Phone, Send } from 'lucide-react'
 import { GithubIcon } from '../GithubIcon'
+import { LinkedinIcon } from '../LinkedinIcon'
 import { useEffect, useRef, useState, type ComponentType, type SVGProps } from 'react'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 import { contacts, type ContactLink } from '@/data/contacts'
@@ -9,6 +10,7 @@ import { Reveal, SplitLines } from '../motion'
 
 const ICONS: Record<ContactLink['id'], ComponentType<SVGProps<SVGSVGElement>>> = {
   github: GithubIcon,
+  linkedin: LinkedinIcon,
   telegram: Send,
   email: Mail,
   phone: Phone,

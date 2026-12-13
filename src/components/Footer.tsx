@@ -6,7 +6,7 @@ const YEAR = new Date().getFullYear()
 
 export function Footer() {
   const { t } = useLanguage()
-  const links = contacts.filter((c) => c.id === 'github' || c.id === 'telegram' || c.id === 'email')
+  const links = contacts.filter((c) => c.id === 'github' || c.id === 'linkedin' || c.id === 'telegram' || c.id === 'email')
 
   return (
     <footer className="hairline border-t">
