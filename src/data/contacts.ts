@@ -45,8 +45,8 @@ export const contacts: ContactLink[] = [
     id: 'linkedin',
     label: 'LinkedIn',
     value: 'Andrew Meryo',
-    copy: 'https://www.linkedin.com/in/%D0%B0%D0%BD%D0%B4%D1%80%D1%96%D0%B9-%D0%BC%D0%B5%D1%80%D0%B9%D0%BE-914130456/',
-    href: 'https://www.linkedin.com/in/%D0%B0%D0%BD%D0%B4%D1%80%D1%96%D0%B9-%D0%BC%D0%B5%D1%80%D0%B9%D0%BE-914130456/',
+    copy: 'https://www.linkedin.com/in/andrew-meryo-914130456/',
+    href: 'https://www.linkedin.com/in/andrew-meryo-914130456/',
     external: true,
   },
 ]

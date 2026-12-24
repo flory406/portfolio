@@ -102,7 +102,7 @@ const en: Dictionary = {
     switchLang: 'Switch language',
   },
   hero: {
-    eyebrow: 'Andrew Meryo / Frontend & Full-Stack Developer',
+    eyebrow: 'Andrew Meryo / Trainee & Junior Frontend Developer',
     titleTop: 'From snake.',
     titleBottom: 'To stack.',
     intro:
@@ -166,7 +166,7 @@ const en: Dictionary = {
     eyebrow: '05 — Contact',
     titleTop: "Let's build",
     titleBottom: 'something.',
-    lead: 'Open to junior frontend / full-stack roles, internships and freelance projects. The fastest way to reach me is Telegram.',
+    lead: 'Open to trainee and junior frontend roles, internships and freelance projects. The fastest way to reach me is Telegram.',
     copy: 'Copy',
     copied: 'Copied',
     open: 'Open',
@@ -194,7 +194,7 @@ const ua: Dictionary = {
     switchLang: 'Змінити мову',
   },
   hero: {
-    eyebrow: 'Андрій Мерйо / Frontend & Full-Stack розробник',
+    eyebrow: 'Андрій Мерйо / Trainee & Junior Frontend розробник',
     titleTop: 'Від змійки.',
     titleBottom: 'До стеку.',
     intro:
@@ -258,7 +258,7 @@ const ua: Dictionary = {
     eyebrow: '05 — Контакти',
     titleTop: 'Створімо',
     titleBottom: 'щось.',
-    lead: 'Відкритий до позицій Junior Frontend / Full-Stack, стажувань і фриланс-проєктів. Найшвидше зі мною можна зв’язатися в Telegram.',
+    lead: 'Відкритий до позицій Trainee / Junior Frontend, стажувань і фриланс-проєктів. Найшвидше зі мною можна зв’язатися в Telegram.',
     copy: 'Копіювати',
     copied: 'Скопійовано',
     open: 'Відкрити',
